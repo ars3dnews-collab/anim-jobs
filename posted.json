@@ -23,7 +23,8 @@
   "e0b61b4636d33834",
   "5e8faa99cef3cc91",
   "3ccc52b950e64ea3",
-  "639f5ef443e1b274"
+  "639f5ef443e1b274",
+  "821adc4b98d7b46b"
  ],
  "links": [
   "11bitstudios.recruitee.com/o/senior-expert-3d-animator-p12",
@@ -35,6 +36,7 @@
   "amuseanimation.bamboohr.com/careers/178",
   "app.sesametime.com/jobs/elguiristudios/49717577-342c-4bc1-ac08-6f214ab9e76e/overview",
   "app.trinethire.com/companies/30538-half-mermaid-productions/jobs/114643-senior-gameplay-animator",
+  "app.trinethire.com/companies/30538-half-mermaid-productions/jobs/127002-cinematic-animator",
   "apply.eyelinestudios.com/careers/job/790316101942",
   "apply.eyelinestudios.com/careers/job/790316222361",
   "apply.eyelinestudios.com/careers/job/790319074247",
@@ -193,6 +195,7 @@
   "jobs.ea.com/en_us/careers/jobdetail/cinematic-animator-2-ea-sports-fc/215669",
   "jobs.ea.com/en_us/careers/jobdetail/cinematic-animator-ea-sports-fc/215673",
   "jobs.ea.com/en_us/careers/jobdetail/gameplay-animator-apex-legends/216556",
+  "jobs.ea.com/en_us/careers/jobdetail/gameplay-animator-ea-sports-fc/216471",
   "jobs.ea.com/en_us/careers/jobdetail/gameplay-animator/216111",
   "jobs.ea.com/en_us/careers/jobdetail/outsource-support-animator-apex-legends/216481",
   "jobs.ea.com/en_us/careers/jobdetail/senior-animator/216091",
@@ -337,12 +340,14 @@
   "linkedin.com/feed/update/urn:li:activity:7531060829455310848",
   "linkedin.com/feed/update/urn:li:activity:7533248469579440128",
   "linkedin.com/feed/update/urn:li:activity:7533544544223748096",
+  "linkedin.com/feed/update/urn:li:activity:7533865507314118656",
   "linkedin.com/jobs/view/4446683101",
   "linkedin.com/jobs/view/4448804439",
   "linkedin.com/jobs/view/4460669982",
   "linkedin.com/jobs/view/4474352954",
   "linkedin.com/jobs/view/4481453946",
   "linkedin.com/jobs/view/4486079788",
+  "linkedin.com/jobs/view/4496761529",
   "linkedin.com/posts/3danimator-senioranimator-maya-share-7503283704627175424-ouyx",
   "lmn.co.id/careers/openings/animator-leadsupervisor-na7",
   "lnkd.in/p/gpvnk4fh",
@@ -358,6 +363,7 @@
   "nwave.bamboohr.com/careers/236",
   "odoo.doghousefilms.eu/jobs/detail/outfoxed-3d-senior-animator-maya-52",
   "owi.bamboohr.com/careers/205",
+  "paper-snake.homerun.co/junior-mid-animators/en",
   "passionrepublic.com/career",
   "prismaticstudios.co.nz/careers",
   "redbarrels.bamboohr.com/careers/57",
@@ -411,13 +417,9 @@
   "xboxgaming.wd1.myworkdayjobs.com/external/job/woodland-hills/activision-2027-summer-internships---animation_r028148",
   "xboxgaming.wd1.myworkdayjobs.com/external/job/work-remotely---california/viewmodel-gameplay-animator---sledgehammer-games_r028211-1",
   "yellowbrickgames.ca/job/senior-technical-animator",
-  "zoicstudios.applytojob.com/apply/0arglif1qn/us-senior-character-animators",
   "zeilt.suricate.app/fr/offer-details/cmx04fvx1000010u62fpggiez",
-  "paper-snake.homerun.co/junior-mid-animators/en",
-  "linkedin.com/jobs/view/4496761529",
-  "linkedin.com/feed/update/urn:li:activity:7533865507314118656",
-  "jobs.ea.com/en_us/careers/jobdetail/gameplay-animator-ea-sports-fc/216471",
-  "app.trinethire.com/companies/30538-half-mermaid-productions/jobs/127002-cinematic-animator"
+  "zoicstudios.applytojob.com/apply/0arglif1qn/us-senior-character-animators",
+  "jobs.smartrecruiters.com/ubisoft2/744000164837404-senior-technical-animator-rainbow-six-siege"
  ],
  "glossary": {
   "t:animator, 3d": "3D-аниматор",
@@ -447,7 +449,8 @@
   "t:gameplay animator, 3d": "Геймплейный 3D-аниматор",
   "p:paris, île-de-france, france": "Париж, Иль-де-Франс, Франция",
   "t:cinematic animator, 3d": "Синематик 3D-аниматор",
-  "p:brooklyn, new york, united states": "Бруклин, Нью-Йорк, США"
+  "p:brooklyn, new york, united states": "Бруклин, Нью-Йорк, США",
+  "p:montreal, quebec, canada": "Монреаль, Квебек, Канада"
  },
  "channel_scanned": true
 }
