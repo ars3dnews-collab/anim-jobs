@@ -35,7 +35,8 @@
   "641aeaed35d2211e",
   "6ea1ca68acf18740",
   "b4b3991b52c7b3f8",
-  "020380ac03012b49"
+  "020380ac03012b49",
+  "24ddf35dc115ddf4"
  ],
  "links": [
   "11bitstudios.recruitee.com/o/senior-expert-3d-animator-p12",
@@ -87,6 +88,7 @@
   "careers.embark-studios.com/jobs/8517286-senior-animator",
   "careers.embark-studios.com/jobs/8749083-animator",
   "careers.foolstheory.com/jobs/8643997-cinematic-animator",
+  "careers.ilogos.biz/jobs/8845652-3d-character-animator-cartoon",
   "careers.lastarrowgames.com/jobs/8196998-senior-lead-animator",
   "careers.qvisten.no/vacancies/76/animator-internship--spring-2027.html",
   "careers.risepeople.com/inflexion-studios-inc/en/17242_technical-animator",
@@ -206,6 +208,7 @@
   "jobs.ea.com/en_us/careers/jobdetail/animator-maxis/216564",
   "jobs.ea.com/en_us/careers/jobdetail/animator/216291",
   "jobs.ea.com/en_us/careers/jobdetail/animator/216717",
+  "jobs.ea.com/en_us/careers/jobdetail/animator/216860",
   "jobs.ea.com/en_us/careers/jobdetail/cinematic-animator-2-ea-sports-fc/215669",
   "jobs.ea.com/en_us/careers/jobdetail/cinematic-animator-ea-sports-fc/215673",
   "jobs.ea.com/en_us/careers/jobdetail/gameplay-animator-apex-legends/216556",
@@ -412,6 +415,7 @@
   "vertexbee.notion.site/1539b7bdf47f80a6a061e2ccf0edb5d4",
   "void.bamboohr.com/careers/117",
   "void.bamboohr.com/careers/118",
+  "void.bamboohr.com/careers/121",
   "warnerbros.wd5.myworkdayjobs.com/global/job/montreal-888-boul-de-maisonneuve-est/animateurtrice-avance---advanced-animator_r000104758-1",
   "warnerbros.wd5.myworkdayjobs.com/global/job/montreal-888-boul-de-maisonneuve-est/animateurtrice-technique-avance---advanced-technical-animator_r000110042-1",
   "wildbrain-career.talent-soft.com/job/job-lead-animator-cg-feature-_5745.aspx",
@@ -439,9 +443,7 @@
   "yellowbrickgames.ca/job/senior-technical-animator",
   "zeilt.suricate.app/fr/offer-details/cmx04fvx1000010u62fpggiez",
   "zoicstudios.applytojob.com/apply/0arglif1qn/us-senior-character-animators",
-  "jobs.ea.com/en_us/careers/jobdetail/animator/216860",
-  "careers.ilogos.biz/jobs/8845652-3d-character-animator-cartoon",
-  "void.bamboohr.com/careers/121"
+  "explore.jobs.netflix.net/careers/job/790319880291-animation-supervisor-sydney-australia"
  ],
  "glossary": {
   "t:animator, 3d": "3D-аниматор",
@@ -480,7 +482,9 @@
   "t:cinematic animator, 3d (facial)": "3D-аниматор синематиков (лицевая анимация)",
   "p:burbank, california, united states": "Бербанк, Калифорния, США",
   "p:gibraltar": "Gibraltar",
-  "p:cork, ireland": "Cork, Ireland"
+  "p:cork, ireland": "Cork, Ireland",
+  "t:animation supervisor": "Супервайзер анимации",
+  "p:sydney, new south wales, australia": "Сидней, Новый Южный Уэльс, Австралия"
  },
  "channel_scanned": true
 }
