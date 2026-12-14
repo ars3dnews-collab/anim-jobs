@@ -54,7 +54,8 @@
   "1fc65c01be8d1835",
   "b931ca51f56eb991",
   "52fc7f3cf11a48bb",
-  "dc7240e0e77e33a2"
+  "dc7240e0e77e33a2",
+  "94b84d48019310af"
  ],
  "links": [
   "11bitstudios.recruitee.com/o/senior-expert-3d-animator-p12",
@@ -182,6 +183,8 @@
   "job-boards.greenhouse.io/2k/jobs/7964937003",
   "job-boards.greenhouse.io/2k/jobs/7989570003",
   "job-boards.greenhouse.io/2k/jobs/7989577003",
+  "job-boards.greenhouse.io/2k/jobs/8226974003",
+  "job-boards.greenhouse.io/2k/jobs/8226977003",
   "job-boards.greenhouse.io/cloudchamberen/jobs/7888163003",
   "job-boards.greenhouse.io/cloudchamberen/jobs/7888165003",
   "job-boards.greenhouse.io/cloudchamberen/jobs/8046880003",
@@ -433,6 +436,7 @@
   "snail-games-usa-inc.hiringthing.com/job/1061235/lead-animator-central-art-team",
   "squeezestudio.recruitee.com/l/en/o/animateur-3d-senior-3",
   "stimstudio.com/en/careers/animator-all-levels",
+  "stimstudio.com/en/careers/animator-lead",
   "stirlinganimationstudios.bamboohr.com/careers/85",
   "sumodigitalltd.careers.hibob.com/jobs/28fc8a61-7bbd-4712-a68b-7521e6c62d58",
   "sumodigitalltd.careers.hibob.com/jobs/d1b452a9-5577-411f-b1c2-f324afe004ad",
@@ -477,9 +481,7 @@
   "yellowbrickgames.ca/job/senior-technical-animator",
   "zeilt.suricate.app/fr/offer-details/cmx04fvx1000010u62fpggiez",
   "zoicstudios.applytojob.com/apply/0arglif1qn/us-senior-character-animators",
-  "stimstudio.com/en/careers/animator-lead",
-  "job-boards.greenhouse.io/2k/jobs/8226974003",
-  "job-boards.greenhouse.io/2k/jobs/8226977003"
+  "point-blank-games.com/index.php"
  ],
  "glossary": {
   "t:animator, 3d": "3D-аниматор",
@@ -531,7 +533,8 @@
   "p:british columbia, canada": "Британская Колумбия, Канада",
   "p:minneapolis, minnesota, united states": "Миннеаполис, Миннесота, США",
   "p:angoulême, france": "Ангулем, Франция",
-  "p:novato, california, united states": "Новато, Калифорния, США"
+  "p:novato, california, united states": "Новато, Калифорния, США",
+  "p:berlin, berlin, germany": "Берлин, Германия"
  },
  "channel_scanned": true
 }
